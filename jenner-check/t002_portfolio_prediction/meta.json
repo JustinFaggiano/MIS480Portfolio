@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_portfolio_prediction",
+  "source_file": "PortfolioPrediction.sas",
+  "source_blob_sha": "63c1e2b8f611b677e86b32ccf8721a598612b833",
+  "source_commit": "adcc9d7b831768ad92bd67e88f66445ef82d4d97",
+  "notes": "Script unmodified. Fits a PROC LOGISTIC model of STEM-major enrollment (X4RFDGMJSTEM) on parent education, family income, region, AP coursework, and reason-for-major, then prints predicted probabilities. autoexec.sas seeds a 62-row synthetic WORK.query (2 rows carry negative sentinel values on filtered columns to exercise the script's own WHERE clause) with category cardinalities kept small relative to sample size so the CLASS-variable design matrix is well-posed."
+}

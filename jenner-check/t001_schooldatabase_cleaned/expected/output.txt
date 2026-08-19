@@ -1,0 +1,35 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.query
+Observations:  30
+Variables:     8
+
+Variables (in alphabetical order):
+
+  #  Variable      Type    Len  Format  Label
+---  ------------  ----  -----  ------  -----
+  1  S2ANYAP        Num      8          
+  2  S4MAJMAINRSN   Num      8          
+  3  STU_ID         Num      8          
+  4  X1FAMINCOME    Num      8          
+  5  X1PAR1EDU      Num      8          
+  6  X1PAR2EDU      Num      8          
+  7  X1REGION       Num      8          
+  8  X4RFDGMJSTEM   Num      8          
+
+-------------------------------------------------------------------------------
+
+
+  Obs  LIBNAME  MEMNAME  MEMLABEL  TYPEMEM          NAME  TYPE  LENGTH  VARNUM  LABEL  FORMAT  FORMATL  FORMATD  INFORMAT  INFORML  INFORMD  JUST  NPOS  NOBS  ENGINE  CRDATE  MODATE  DELOBS  IDXUSAGE  MEMTYPE  IDXCOUNT  PROTECT  FLAGS  COMPRESS  REUSE  SORTED  SORTEDBY  CHARSET  COLLATE  NODUPKEY  NODUPREC  ENCRYPT  POINTOBS  GENMAX  GENNUM  GENNEXT  TRANSCOD
+-----  -------  -------  --------  -------  ------------  ----  ------  ------  -----  ------  -------  -------  --------  -------  -------  ----  ----  ----  ------  ------  ------  ------  --------  -------  --------  -------  -----  --------  -----  ------  --------  -------  -------  --------  --------  -------  --------  ------  ------  -------  --------
+    1  WORK     QUERY                       S2ANYAP          1       8       7                       0        0                  0        0     .     .    30  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+    2  WORK     QUERY                       S4MAJMAINRSN     1       8       8                       0        0                  0        0     .     .    30  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+    3  WORK     QUERY                       STU_ID           1       8       1                       0        0                  0        0     .     .    30  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+    4  WORK     QUERY                       X1FAMINCOME      1       8       4                       0        0                  0        0     .     .    30  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+    5  WORK     QUERY                       X1PAR1EDU        1       8       2                       0        0                  0        0     .     .    30  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+    6  WORK     QUERY                       X1PAR2EDU        1       8       3                       0        0                  0        0     .     .    30  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+    7  WORK     QUERY                       X1REGION         1       8       5                       0        0                  0        0     .     .    30  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+    8  WORK     QUERY                       X4RFDGMJSTEM     1       8       6                       0        0                  0        0     .     .    30  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+

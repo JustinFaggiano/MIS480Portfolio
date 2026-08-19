@@ -1,0 +1,183 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.QUERY      
+Response Variable          X4RFDGMJSTEM    
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        60
+Number of Observations Used        60
+
+              Response Profile              
+  Probability modeled is X4RFDGMJSTEM='1'   
+
+Ordered Value  X4RFDGMJSTEM  Total Frequency
+-------------  ------------  ---------------
+            1  0                          34
+            2  1                          26
+
+                   Class Level Information                    
+
+                                   Design Variables
+Class         Value                                           
+------------  --------  --------  --------  --------  --------
+X1PAR1EDU     1                1         0         0          
+              2                0         1         0          
+              3                0         0         1          
+              4                0         0         0          
+X1PAR2EDU     1                1         0         0          
+              2                0         1         0          
+              3                0         0         1          
+              4                0         0         0          
+X1FAMINCOME   1                1         0         0         0
+              2                0         1         0         0
+              3                0         0         1         0
+              4                0         0         0         1
+              5                0         0         0         0
+X1REGION      1                1         0         0          
+              2                0         1         0          
+              3                0         0         1          
+              4                0         0         0          
+S2ANYAP       0                1                              
+              1                0                              
+S4MAJMAINRSN  1                1         0                    
+              2                0         1                    
+              3                0         0                    
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                84.108                    94.135
+SC                 86.202                   129.739
+-2 Log L           82.108                    60.135
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     21.9726        16      0.1441
+Score                17.9830        16      0.3249
+Wald                 11.5540        16      0.7741
+
+                       Analysis of Maximum Likelihood Estimates                        
+
+Parameter                     DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                      1    2.2252          1.6584           1.8004      0.1797
+X1PAR1EDU     1                1   -2.3176          1.3202           3.0816      0.0792
+X1PAR1EDU     2                1   -1.9061          1.3704           1.9346      0.1643
+X1PAR1EDU     3                1   -1.2595          1.1948           1.1114      0.2918
+X1PAR2EDU     1                1   -0.2576          0.9757           0.0697      0.7918
+X1PAR2EDU     2                1   -1.5424          1.0923           1.9939      0.1579
+X1PAR2EDU     3                1   -0.7077          1.1499           0.3788      0.5382
+X1FAMINCOME   1                1    1.3742          1.0672           1.6581      0.1979
+X1FAMINCOME   2                1    1.7895          1.1438           2.4476      0.1177
+X1FAMINCOME   3                1    0.5069          1.2729           0.1586      0.6904
+X1FAMINCOME   4                1    2.1996          1.4962           2.1614      0.1415
+X1REGION      1                1   -1.7831          1.2155           2.1521      0.1424
+X1REGION      2                1   -0.5616          1.0430           0.2900      0.5902
+X1REGION      3                1   -1.0645          1.2435           0.7328      0.3920
+S2ANYAP       0                1   -1.5336          0.7317           4.3934      0.0361
+S4MAJMAINRSN  1                1    1.0512          1.0903           0.9295      0.3350
+S4MAJMAINRSN  2                1   -0.3949          1.0907           0.1311      0.7173
+
+                     Odds Ratio Estimates                      
+
+                                     95% Wald Confidence Limits
+Effect               Point Estimate                            
+-------------------  --------------  ------------  ------------
+X1PAR1EDU 1 vs 4              0.099         0.007         1.310
+X1PAR1EDU 2 vs 4              0.149         0.010         2.181
+X1PAR1EDU 3 vs 4              0.284         0.027         2.951
+X1PAR2EDU 1 vs 4              0.773         0.114         5.232
+X1PAR2EDU 2 vs 4              0.214         0.025         1.819
+X1PAR2EDU 3 vs 4              0.493         0.052         4.693
+X1FAMINCOME 1 vs 5            3.952         0.488        32.005
+X1FAMINCOME 2 vs 5            5.987         0.636        56.339
+X1FAMINCOME 3 vs 5            1.660         0.137        20.119
+X1FAMINCOME 4 vs 5            9.022         0.481       169.373
+X1REGION 1 vs 4               0.168         0.016         1.821
+X1REGION 2 vs 4               0.570         0.074         4.405
+X1REGION 3 vs 4               0.345         0.030         3.946
+S2ANYAP 0 vs 1                0.216         0.051         0.905
+S4MAJMAINRSN 1 vs 3           2.861         0.338        24.246
+S4MAJMAINRSN 2 vs 3           0.674         0.079         5.714
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      86.2  Somers' D     0.724
+Percent Discordant      13.8  Gamma         0.724
+Percent Tied             0.0  Tau-a         0.362
+Pairs                    884  c             0.862
+
+
+  Obs  X4RFDGMJSTEM  predicted_probability
+-----  ------------  ---------------------
+    1             0               0.291711
+    2             0               0.272172
+    3             0               0.027566
+    4             1               0.634513
+    5             0               0.538377
+    6             1               0.898058
+    7             0               0.051462
+    8             0               0.767923
+    9             0               0.390939
+   10             0               0.015909
+   11             0               0.181745
+   12             0               0.014303
+   13             0               0.287916
+   14             0                0.88256
+   15             0               0.360725
+   16             1               0.984742
+   17             1               0.410181
+   18             0                0.28806
+   19             0               0.200157
+   20             0               0.090133
+   21             0               0.438669
+   22             0               0.145083
+   23             0               0.432006
+   24             1               0.618518
+   25             1               0.416783
+   26             0               0.270441
+   27             0               0.962485
+   28             1               0.469812
+   29             1               0.826174
+   30             1               0.655737
+   31             1               0.725542
+   32             0               0.618475
+   33             1                 0.8616
+   34             1               0.962119
+   35             0               0.040709
+   36             0               0.099388
+   37             1               0.400837
+   38             0               0.279789
+   39             0               0.096306
+   40             0                0.53485
+   41             0               0.015973
+   42             1                0.30178
+   43             0               0.023524
+   44             0               0.136566
+   45             0               0.373829
+   46             1               0.459254
+   47             1                 0.7423
+   48             1               0.293121
+   49             1               0.495551
+   50             1                0.53919
+   51             1               0.677147
+   52             1                0.30883
+   53             1               0.680935
+   54             0               0.106822
+   55             1               0.662511
+   56             1               0.580638
+   57             1                0.63823
+   58             0               0.274353
+   59             0               0.405727
+   60             1               0.839245
+
