@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T09:04:42Z",
+  "_captured_run_id": "r_babc2d410d4e46cd81fbbd2e3e5a8e4d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table WORK.query created.",
+    "NOTE: PROC CONTENTS: OUT=WORK.details created with 8 variables",
+    "NOTE: PROC CONTENTS completed: 30 observations, 8 variables",
+    "NOTE: PROC PRINT completed: 8 observations printed, 41 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

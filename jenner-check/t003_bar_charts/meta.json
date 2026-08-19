@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_bar_charts",
+  "source_file": "BarCharts.sas",
+  "source_blob_sha": "5cb8099827ea0796ec1c62ec974e1ac46e07f8dc",
+  "source_commit": "adcc9d7b831768ad92bd67e88f66445ef82d4d97",
+  "notes": "Script unmodified. Three PROC SGPLOT calls chart mean predicted STEM-enrollment probability, grouped by X4RFDGMJSTEM, against reason-for-major, AP coursework, and parent-2 education level. autoexec.sas seeds a 40-row synthetic predicted_values dataset (the shape PortfolioPrediction.sas's OUTPUT OUT= produces, see jenner-check/t002_* in this PR) with the columns the script plots."
+}

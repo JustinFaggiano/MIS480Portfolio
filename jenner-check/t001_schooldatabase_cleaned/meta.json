@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_schooldatabase_cleaned",
+  "source_file": "SchoolDatabaseCleaned (1).sas",
+  "source_blob_sha": "54d5658adf085958c14473af284524d9340dcee3",
+  "source_commit": "adcc9d7b831768ad92bd67e88f66445ef82d4d97",
+  "notes": "Script unmodified. Extracts 8 HSLS:09-style columns from WORK.IMPORT via PROC SQL, then reports the resulting structure with PROC DATASETS/CONTENTS and PROC PRINT. WORK.IMPORT is normally produced interactively via SAS Studio's PROC IMPORT of a restricted-use survey extract not present in the repo; autoexec.sas seeds a 30-row synthetic stand-in with the same column names and small-integer/negative-sentinel coding convention the script expects."
+}

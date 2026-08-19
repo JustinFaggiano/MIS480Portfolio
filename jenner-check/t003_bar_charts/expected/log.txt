@@ -1,0 +1,19 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA predicted_values
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote predicted_values (40 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=predicted_values
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC SGPLOT data=predicted_values
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: PROC SGPLOT data=predicted_values
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
